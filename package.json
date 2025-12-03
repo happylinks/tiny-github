@@ -1,0 +1,19 @@
+{
+  "name": "tgh",
+  "version": "1.0.0",
+  "module": "index.ts",
+  "type": "module",
+  "bin": {
+    "tgh": "index.ts"
+  },
+  "scripts": {
+    "build": "bun build index.ts --compile --outfile tgh",
+    "install-cli": "bun run build && mkdir -p ~/.local/bin && cp tgh ~/.local/bin/"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "peerDependencies": {
+    "typescript": "^5"
+  }
+}
